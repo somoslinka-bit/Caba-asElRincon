@@ -1,0 +1,12 @@
+# Capturas y screenshots sueltos en la raíz
+/*.jpeg
+/*.jpg
+/*.avif
+/*.png
+/*.webp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
