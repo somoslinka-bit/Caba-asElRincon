@@ -256,6 +256,47 @@ body {
 }
 .pillar-card:hover .pillar-img { transform: scale(1.04); }
 
+/* ---- GALLERY ---- */
+.gallery-grid {
+  columns: 2;
+  column-gap: 8px;
+}
+@media (min-width: 640px)  { .gallery-grid { columns: 3; } }
+@media (min-width: 1024px) { .gallery-grid { columns: 4; } }
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 600ms var(--ease-expo);
+}
+.gallery-item:hover img { transform: scale(1.04); }
+
+/* ---- ACCOMMODATION VARIANTS ---- */
+.accom-variant {
+  padding: 0.75rem 1rem;
+  background-color: var(--color-bg-alt);
+  border-left: 2px solid var(--color-primary);
+}
+.accom-variant-title {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+.accom-variant-beds {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
 /* ---- CABIN CARDS ---- */
 .cabin-card {
   background-color: #fff;
@@ -281,6 +322,11 @@ body {
   background-color: var(--color-bg-alt);
   padding: 0.25rem 0.625rem;
 }
+.cabin-badge--gold {
+  color: var(--color-gold);
+  background-color: rgba(196,151,74,.1);
+}
+
 .cabin-type {
   font-family: var(--font-sans);
   font-size: 0.6875rem;
