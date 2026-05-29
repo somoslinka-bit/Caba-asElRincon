@@ -3,8 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="El Rincón — Cabañas de montaña en las sierras de Tandil, Buenos Aires. Naturaleza, silencio y descanso verdadero.">
-  <title>El Rincón — Cabañas en Tandil</title>
+
+  <!-- SEO básico -->
+  <title>El Rincón — Cabañas y Bungalows en Tandil | Con pileta y parrilla</title>
+  <meta name="description" content="Cabañas y bungalows en Tandil para 2 a 5 personas. Pileta, parrilla, desayuno artesanal y naturaleza serrana en las sierras de Buenos Aires. Reservas por WhatsApp.">
+  <link rel="canonical" href="https://elrincontandil.com.ar/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="El Rincón Tandil">
+  <meta property="og:title" content="El Rincón — Cabañas y Bungalows en Tandil">
+  <meta property="og:description" content="Cabañas y bungalows en Tandil para 2 a 5 personas. Pileta, parrilla, desayuno artesanal y naturaleza serrana en las sierras de Buenos Aires.">
+  <meta property="og:url" content="https://elrincontandil.com.ar/">
+  <meta property="og:image" content="https://elrincontandil.com.ar/public/Atardecer-Pileta.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="El Rincón — Cabañas y Bungalows en Tandil">
+  <meta name="twitter:description" content="Cabañas y bungalows en Tandil para 2 a 5 personas. Pileta, parrilla, desayuno artesanal y naturaleza serrana en las sierras de Buenos Aires.">
+  <meta name="twitter:image" content="https://elrincontandil.com.ar/public/Atardecer-Pileta.jpeg">
+
+  <!-- Schema: LodgingBusiness + AggregateRating -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "El Rincón — Cabañas Tandil",
+    "description": "Complejo de cabañas y bungalows en las sierras de Tandil, Buenos Aires. Bungalows para 2 a 5 personas con pileta, parrilla, desayuno artesanal y naturaleza serrana.",
+    "url": "https://elrincontandil.com.ar",
+    "telephone": "+5492494637714",
+    "email": "reservas@elrincontandil.com.ar",
+    "sameAs": [
+      "https://instagram.com/elrincontandil",
+      "https://wa.me/5492494637714"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tandil",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.3417723,
+      "longitude": -59.1785002
+    },
+    "image": "https://elrincontandil.com.ar/public/Atardecer-Pileta.jpeg",
+    "priceRange": "$$",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parrilla", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Pileta", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Estacionamiento privado", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Desayuno artesanal", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "bestRating": "5",
+      "worstRating": "1",
+      "reviewCount": "3"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+        "author": { "@type": "Person", "name": "María y Juan" },
+        "reviewBody": "Lugar mágico, volvimos enamorados de Tandil y de El Rincón. La cabaña del Bosque es todo lo que necesitábamos para desconectarnos."
+      },
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+        "author": { "@type": "Person", "name": "Familia García" },
+        "reviewBody": "El mejor lugar para desconectarse. Silencio total, naturaleza a tu alrededor y mucho confort. Volvemos seguro con toda la familia."
+      },
+      {
+        "@type": "Review",
+        "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+        "author": { "@type": "Person", "name": "Laura R." },
+        "reviewBody": "El Mirador es pura magia. Vista increíble, silencio total. Lo recomiendo sin dudas para una escapada romántica."
+      }
+    ]
+  }
+  </script>
+
+  <!-- Preload imagen hero (LCP) -->
+  <link rel="preload" as="image" href="public/Atardecer-Pileta.jpeg">
 
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,7 +187,7 @@
         Tandil · Buenos Aires
       </span>
       <h1 class="font-serif text-5xl md:text-7xl lg:text-[5.5rem] font-light text-white leading-[1.08] mb-6">
-        Tu refugio en<br><em>las sierras</em>
+        Cabañas en Tandil —<br><em>tu refugio en las sierras</em>
       </h1>
       <p class="font-sans text-base md:text-[1.0625rem] font-light text-white/75 max-w-lg mx-auto mb-10 leading-relaxed">
         Desconectate del ruido. Encontrate con la naturaleza, el silencio y lo que realmente importa.
@@ -466,7 +553,7 @@
         <!-- Texto -->
         <div class="animate-on-scroll fade-up">
           <span class="label-text">Ubicación</span>
-          <h2 class="section-title mt-2 mb-5">En el corazón de las sierras</h2>
+          <h2 class="section-title mt-2 mb-5">En el corazón de las sierras de Tandil</h2>
           <p class="body-text mb-8">
             El Rincón se encuentra en las afueras de Tandil, rodeado de monte nativo y con acceso directo a los senderos serranos. A pocos minutos del centro, pero a un mundo de distancia del ruido.
           </p>

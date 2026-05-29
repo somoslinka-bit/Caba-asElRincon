@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elrincontandil.com.ar/sitemap.xml
